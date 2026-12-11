@@ -77,7 +77,7 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 
 ## Observation
 
-<img width="427" height="593" alt="image" src="https://github.com/user-attachments/assets/6a207910-e1ca-4056-a79f-72cfebb3c459" />
+<img width="1080" height="583" alt="image" src="https://github.com/user-attachments/assets/56f1bb54-9118-49d0-96fa-b79b29010d4b" />
 
 
 ## Graph
